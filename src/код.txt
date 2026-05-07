@@ -1,0 +1,57 @@
+namespace DanceSchool.Models
+{
+    public class ModelStatus
+    {
+        public int IdStatus { get; set; }
+        public string Name { get; set; }
+    }
+
+    public class ModelType
+    {
+        public int IdType { get; set; }
+        public string Name { get; set; }
+    }
+
+    public class ModelEventStatus
+    {
+        public int IdEventStatus { get; set; }
+        public string Name { get; set; }
+    }
+
+    public class ModelCategory
+    {
+        public int IdCategory { get; set; }
+        public string Name { get; set; }
+    }
+
+    public class ModelDirection
+    {
+        public int IdDirection { get; set; }
+        public string Name { get; set; }
+    }
+
+    public class ModelDayOfWeek
+    {
+        public int IdDayOfWeek { get; set; }
+        public string Name { get; set; }
+    }
+
+    public class ModelAccessStatus
+    {
+        public int IdAccessStatus { get; set; }
+        public string Name { get; set; }
+    }
+
+    public class ModelAttendanceStatus
+    {
+        public int IdAttendanceStatus { get; set; }
+        public string Name { get; set; }
+    }
+
+    public class ModelResult
+    {
+        public int IdResult { get; set; }
+        public string Name { get; set; }
+    }
+}
+
